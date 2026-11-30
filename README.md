@@ -29,3 +29,7 @@ docker run -d --name mbsp-sarl --restart unless-stopped -p 3000:3000 mbsp-sarl
 Le design et les mentions de démonstration sont conservés. L’indexation reste désactivée jusqu’à validation de la mise en ligne officielle.
 Le formulaire prépare un courriel via `mailto:` : le visiteur vérifie et envoie la demande depuis sa messagerie. Aucun envoi automatique côté serveur.
 Les polices sont hébergées localement. Les visuels illustratifs existants sont inclus.
+
+## Compatibilité Nixpacks
+
+Le Dockerfile Node.js 22 est le mode de déploiement recommandé. Si Nixpacks reste sélectionné dans Dokploy, le fichier `nixpacks.toml` impose Node.js 22, copie les médias dans le serveur standalone et lance celui-ci sur `0.0.0.0:3000`. Retirer toute surcharge Dokploy qui impose Node.js 18 ou remplace les commandes de build/démarrage.
