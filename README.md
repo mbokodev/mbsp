@@ -27,6 +27,6 @@ docker run -d --name mbsp-sarl --restart unless-stopped -p 3000:3000 mbsp-sarl
 
 ## État du contenu
 
-Le design et les mentions de démonstration sont conservés. L’indexation reste désactivée jusqu’à validation de la mise en ligne officielle.
+Les mentions de démonstration ont été retirées. L’indexation reste désactivée jusqu’à la configuration SEO.
 Le formulaire prépare un courriel via `mailto:` : le visiteur vérifie et envoie la demande depuis sa messagerie. Aucun envoi automatique côté serveur.
 Les polices sont hébergées localement. Les visuels illustratifs existants sont inclus.
